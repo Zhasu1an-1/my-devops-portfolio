@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Zhasulan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Zhasulan<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+    </nav>
+  </header>
+
+  <main class="container page-main">
+    <section class="section-title page-title">
+      <p class="eyebrow">Let's connect</p>
+      <h1>Contact Me</h1>
+    </section>
+
+    <section class="contact-layout">
+      <div class="glass-card">
+        <h2>Contact Information</h2>
+        <p><strong>Name:</strong> Zhasulan</p>
+        <p><strong>Email:</strong> zhasulan@example.com</p>
+        <p><strong>Location:</strong> Kazakhstan</p>
+        <p><strong>Availability:</strong> Open to learning and building projects</p>
+      </div>
+
+      <form class="contact-form glass-card">
+        <h2>Send a Message</h2>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name" />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your email" />
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message..."></textarea>
+
+        <button type="button" class="btn primary-btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Last Deployment: April 20, 2026</p>
+      <p>Contact page • Clean and responsive</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
